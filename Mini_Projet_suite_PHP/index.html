@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Développement Web 1 - ISSAT Sousse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/web.css">
+    <link rel="stylesheet" href="css/accueil.css">
+</head>
+<body>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header>
+        <div class="hero">
+            <div>
+                <span class="eyebrow">ISSAT Sousse · Département Informatique</span>
+                <h1>Développement Web 1</h1>
+                <p>Séances de travaux pratiques : du HTML/CSS aux mini-projets, en passant par JavaScript, le DOM et PHP. Pour chaque partie, retrouvez le rappel de cours et l'énoncé du TP.</p>
+                <div class="chips"><span>5 parties</span><span>Rappels de cours</span><span>Énoncés de TP</span><span>Mini-projets</span></div>
+                <div class="hero-actions">
+                    <a class="btn-fascicule" href="#parcours">🧭 Voir le parcours</a>
+                    <button class="theme-toggle" id="theme-toggle" type="button">Changer de thème</button>
+                </div>
+            </div>
+            <pre class="code-peek" aria-hidden="true"><span class="c">// Développement Web 1</span>
+<span class="k">const</span> parcours = [
+  <span class="s">"HTML/CSS"</span>, <span class="s">"JavaScript"</span>,
+  <span class="s">"DOM"</span>, <span class="s">"PHP"</span>,
+  <span class="s">"Mini-projets"</span>
+];</pre>
+        </div>
+    </header>
+
+    <main>
+        <section class="card" id="parcours">
+            <h2>Parcours du module</h2>
+            <p>Suivez les parties dans l'ordre : chacune s'appuie sur la précédente. Ouvrez d'abord le rappel de cours, puis réalisez les exercices de l'énoncé du TP. Dans les énoncés, la case « Terminé » garde votre progression dans votre navigateur.</p>
+        </section>
+
+        <div class="parcours">
+            <article class="etape notion" style="--c1:#ff7a45;--c2:#ff4f9a">
+                <div class="noeud">1</div>
+                <div class="card etape-carte">
+                    <div class="etape-info">
+                        <span class="etiquette">Partie 1</span>
+                        <h2>HTML / CSS</h2>
+                        <p>Structurer et mettre en forme des pages web : HTML5 sémantique, Flexbox, Grid, formulaires, responsive, transitions et animations. Onze exercices pour construire des pages modernes.</p>
+                        <ul class="tags"><li>HTML5</li><li>Flexbox</li><li>Grid</li><li>Responsive</li><li>Animations</li></ul>
+                    <div class="progression" data-progression="tp-html-css-termines:11"><div class="barre"><span></span></div><small class="valeur"></small></div>
+                    </div>
+                    <div class="etape-actions"><a class="btn-prim" href="rappel-html-css.html">📘 Rappel de cours</a><a class="btn-sec" href="tp-html-css.html">📝 Énoncé du TP</a></div>
+                </div>
+            </article>
+
+            <article class="etape notion" style="--c1:#e67700;--c2:#f59f00">
+                <div class="noeud">2</div>
+                <div class="card etape-carte">
+                    <div class="etape-info">
+                        <span class="etiquette">Partie 2</span>
+                        <h2>JavaScript (ES6+)</h2>
+                        <p>Les bases du langage : boucle for, fonctions, objets, modules et cookies. Huit exercices sur les fonctions fléchées, les tableaux et les chaînes de caractères.</p>
+                        <ul class="tags"><li>Boucles</li><li>Fonctions</li><li>Objets</li><li>Modules</li><li>Cookies</li></ul>
+                    </div>
+                    <div class="etape-actions"><a class="btn-prim" href="cours.html">📘 Rappel de cours</a><a class="btn-sec" href="tp.html">📝 Énoncé du TP</a></div>
+                </div>
+            </article>
+
+            <article class="etape notion" style="--c1:#12b886;--c2:#22b8cf">
+                <div class="noeud">3</div>
+                <div class="card etape-carte">
+                    <div class="etape-info">
+                        <span class="etiquette">Partie 3</span>
+                        <h2>JavaScript : le DOM</h2>
+                        <p>Manipuler la page : sélectionner des éléments, modifier le contenu et le style, réagir aux événements, créer des éléments, stocker avec cookies et localStorage. Neuf exercices dont un jeu de mémoire.</p>
+                        <ul class="tags"><li>DOM</li><li>Événements</li><li>localStorage</li><li>Minuteries</li></ul>
+                    <div class="progression" data-progression="tp-js2-termines:9"><div class="barre"><span></span></div><small class="valeur"></small></div>
+                    </div>
+                    <div class="etape-actions"><a class="btn-prim" href="rappel-dom.html">📘 Rappel de cours</a><a class="btn-sec" href="tp2.html">📝 Énoncé du TP</a></div>
+                </div>
+            </article>
+            <article class="etape notion" style="--c1:#7a5cff;--c2:#4c6ef5">
+                <div class="noeud">4</div>
+                <div class="card etape-carte">
+                    <div class="etape-info">
+                        <span class="etiquette">Partie 4</span>
+                        <h2>PHP</h2>
+                        <p>Programmer côté serveur : affichage, variables et tableaux, structures de contrôle, fichiers externes, formulaires, cookies, sessions et accès à une base MySQL avec PDO. Onze exercices.</p>
+                        <ul class="tags"><li>Formulaires</li><li>Cookies</li><li>Sessions</li><li>PDO / MySQL</li></ul>
+                    <div class="progression" data-progression="tp-php-termines:11"><div class="barre"><span></span></div><small class="valeur"></small></div>
+                    </div>
+                    <div class="etape-actions"><a class="btn-prim" href="rappel-php.html">📘 Rappel de cours</a><a class="btn-sec" href="tp-php.html">📝 Énoncé du TP</a></div>
+                </div>
+            </article>
+
+            <article class="etape notion" style="--c1:#3b4cf0;--c2:#7a5cff">
+                <div class="noeud">5</div>
+                <div class="card etape-carte">
+                    <div class="etape-info">
+                        <span class="etiquette">Partie 5</span>
+                        <h2>Mini-projets</h2>
+                        <p>Huit sujets au choix, avec leurs contraintes et leurs livrables, la partie JavaScript et la partie PHP (fonctionnalités à ajouter aux huit sujets) et le modèle de rapport à respecter.</p>
+                        <ul class="tags"><li>8 sujets</li><li>Partie JavaScript</li><li>Partie PHP</li><li>Rapport</li><li>Validation W3C</li></ul>
+                        <span class="choix" id="mon-sujet" hidden></span>
+                    </div>
+                    <div class="etape-actions"><a class="btn-prim" href="mini-projets.html">🚀 Voir les sujets</a><a class="btn-sec" href="mini-projets.html#rapport">📄 Modèle de rapport</a></div>
+                </div>
+            </article>
+        </div>
+
+        <h2 class="titre-section">Ressources complémentaires</h2>
+        <div class="ressources">
+            <a class="res" href="rappel-qualite-web.html"><span class="icone">⚡</span><span><strong>Performance, SEO, accessibilité et bonnes pratiques</strong><small>Les quatre catégories de Lighthouse, avec des outils interactifs.</small></span></a>
+            <a class="res" href="tp-html-css.html#lighthouse"><span class="icone">🔦</span><span><strong>Mesurer avec Lighthouse</strong><small>La méthode rapide, avec captures d'écran, pour noter vos pages.</small></span></a>
+        </div>
+
+        <h2 class="titre-section">Avant de commencer</h2>
+        <div class="conseils">
+            <div class="conseil"><span class="icone">🛠️</span><span><strong>Vos outils</strong><small>VS Code avec l'extension Live Server, et Chrome avec ses outils de développement (F12).</small></span></div>
+            <div class="conseil"><span class="icone">🌐</span><span><strong>Un serveur local</strong><small>Les cookies et les modules exigent une page servie en http(s), pas ouverte directement.</small></span></div>
+            <div class="conseil"><span class="icone">✅</span><span><strong>Votre progression</strong><small>Cochez « Terminé » dans les énoncés de TP : elle s'affiche ici, dans le même navigateur.</small></span></div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <address class="footer-id">
+                <strong>Mr. Sofiene Ben Ahmed</strong>
+                <span>Professeur Tronc Commun</span>
+                <span>Département Informatique</span>
+                <span>Institut Supérieur des Sciences Appliquées et de Technologie de Sousse (ISSAT Sousse)</span>
+            </address>
+            <ul class="footer-contact">
+                <li><span>E-mail</span><a href="mailto:sofiene.benahmed.issatso@gmail.com">sofiene.benahmed.issatso@gmail.com</a></li>
+                <li><span>Tél</span><a href="tel:+21673382656">+216 73 382 656</a></li>
+            </ul>
+        </div>
+        <p class="footer-copy">ISSAT Sousse · Département Informatique · Développement Web 1</p>
+    </footer>
+    <script src="js/web.js"></script>
+    <script src="js/accueil.js"></script>
+</body>
+</html>

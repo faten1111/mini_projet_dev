@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-projets Web FIA3 - ISSAT Sousse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/web.css">
+    <link rel="stylesheet" href="css/projets.css">
+</head>
+<body>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header>
+        <div class="hero">
+            <div>
+                <span class="eyebrow">Département Informatique · FIA3 · A.U. 2025/2026</span>
+                <h1>Mini-projets Web</h1>
+                <p>Huit sujets pour mettre en pratique HTML5, CSS3, JavaScript et PHP. Choisissez un sujet, respectez ses contraintes et rédigez votre rapport selon le modèle fourni.</p>
+                <div class="chips"><span>8 sujets</span><span>6 en HTML/CSS</span><span>2 avec JavaScript</span><span>Partie JavaScript : 8 sujets</span><span>Partie PHP : 8 sujets</span></div>
+                <p class="bilan" id="choix">Aucun sujet choisi pour l'instant</p>
+                <div class="hero-actions">
+                    <a class="btn-fascicule" href="#partie-js">⚡ Partie JavaScript</a>
+                    <a class="btn-fascicule" href="#partie-php">🐘 Partie PHP</a>
+                    <a class="btn-fascicule" href="#rapport">📄 Modèle de rapport</a>
+                    <button class="theme-toggle" id="theme-toggle" type="button">Changer de thème</button>
+                </div>
+            </div>
+            <pre class="code-peek" aria-hidden="true"><span class="c">/* Sujet 1 : header fixe */</span>
+<span class="k">header</span> {
+  <span class="f">position</span>: <span class="s">fixed</span>;
+  <span class="f">top</span>: <span class="s">0</span>;
+  <span class="f">width</span>: <span class="s">100%</span>;
+}</pre>
+        </div>
+    </header>
+
+    <main>
+        <section class="card" id="sujets">
+            <h2>Liste des sujets</h2>
+            <p>Ouvrez « Contraintes techniques et livrables » pour voir tout ce qui est attendu. Le bouton « Choisir ce sujet » garde votre préférence dans ce navigateur seulement : il ne remplace pas l'inscription de votre sujet auprès de l'enseignant.</p>
+            <div class="tabs" role="group" aria-label="Filtrer les sujets">
+                <button class="tab actif" type="button" data-filtre="tous">Tous (8)</button>
+                <button class="tab" type="button" data-filtre="css">HTML / CSS (6)</button>
+                <button class="tab" type="button" data-filtre="js">Avec JavaScript (2)</button>
+            </div>
+        </section>
+
+        <div class="projets">
+            <article class="card projet" id="sujet-1" data-n="1" data-type="css">
+                <h2><span class="num">1</span><span>Page d'accueil d'une startup fictive</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Animations CSS</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer une landing page professionnelle pour une startup imaginaire</li><li>Présenter l'entreprise, ses services, son équipe et ses coordonnées</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3 avec animations CSS</li><li>Header fixe avec navigation fluide</li><li>Sections : « À propos », « Services », « Équipe », « Contact »</li><li>Responsive design obligatoire</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page complète avec header, sections, formulaire</li><li>Fichiers HTML/CSS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-1">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-1">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-2" data-n="2" data-type="css">
+                <h2><span class="num">2</span><span>Blog minimaliste</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Google Fonts</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer un blog simple et élégant</li><li>Mettre en avant les articles avec une mise en page claire</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3 (Google Fonts, styles cohérents)</li><li>Page principale : liste d'articles</li><li>Page d'article : texte justifié, images</li><li>Responsive design obligatoire</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page d'accueil avec liste d'articles</li><li>Page d'article complète</li><li>Fichiers HTML/CSS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-2">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-2">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-3" data-n="3" data-type="css">
+                <h2><span class="num">3</span><span>Tableau de bord (dashboard) statique</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Grid</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer une interface de type admin/dashboard</li><li>Présenter des données fictives sous forme de tableaux et graphiques</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3 (Grid intensif)</li><li>Barre latérale avec menu</li><li>Zone principale avec tableaux et graphiques stylisés</li><li>Responsive design obligatoire</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Interface complète avec sidebar, tableaux, graphiques</li><li>Fichiers HTML/CSS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-3">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-3">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-4" data-n="4" data-type="css">
+                <h2><span class="num">4</span><span>Page « Landing » pour une application mobile</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Parallax CSS</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer une page de présentation pour une app mobile</li><li>Mettre en avant les fonctionnalités et inciter au téléchargement</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3 (parallax en CSS pur)</li><li>Présentation de l'app avec capture d'écran mockup</li><li>Boutons CTA</li><li>Effets de scrolling</li><li>Responsive design obligatoire</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page unique avec présentation, mockup, CTA</li><li>Fichiers HTML/CSS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-4">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-4">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-5" data-n="5" data-type="css">
+                <h2><span class="num">5</span><span>CV interactif en ligne</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>@media print</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer un CV web interactif et imprimable</li><li>Mettre en avant les expériences sous forme de timeline</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3 (FontAwesome, @media print)</li><li>Sections verticales : profil, compétences, expériences, formations</li><li>Timeline CSS pour les expériences</li><li>Mise en forme imprimable</li><li>Responsive design obligatoire</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page CV avec photo, infos, timeline</li><li>Fichiers HTML/CSS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-5">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-5">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-6" data-n="6" data-type="css">
+                <h2><span class="num">6</span><span>Mini magazine en ligne</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>Grid</li><li>Hover zoom</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer une interface type magazine avec plusieurs articles</li><li>Simuler une navigation entre pages</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3 (Grid, hover zoom)</li><li>Page d'accueil avec grille de 6 à 9 articles</li><li>Effet zoom au survol des images</li><li>Navigation simulée entre pages</li><li>Responsive design obligatoire</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page d'accueil avec grille d'articles</li><li>Pages d'article simulées</li><li>Fichiers HTML/CSS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-6">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-6">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-7" data-n="7" data-type="js">
+                <h2><span class="num">7</span><span>Page de quiz interactif</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li class="js">JavaScript</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Créer une interface web ludique pour répondre à un quiz</li><li>Afficher les résultats en temps réel avec feedback visuel</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3, JavaScript</li><li>Responsive design avec Flexbox/Grid</li><li>Accessibilité et animations CSS</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page d'accueil + interface de quiz</li><li>Feedback visuel + score final</li><li>Fichiers HTML/CSS/JS séparés</li><li>Version responsive testée</li></ul>
+                </details>
+                <a class="lien-js" href="#js-7">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-7">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+
+            <article class="card projet" id="sujet-8" data-n="8" data-type="js">
+                <h2><span class="num">8</span><span>Plateforme de cours en ligne (mini LMS)</span></h2>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li class="js">JavaScript</li></ul>
+                <div><h3 class="sous">Objectifs</h3><ul class="liste"><li>Simuler une plateforme d'apprentissage avec navigation entre modules</li><li>Présenter des contenus pédagogiques (texte, images, vidéos)</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3, JavaScript léger</li><li>Responsive design avec Grid/Flexbox</li><li>Navigation fluide + progression visuelle</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page d'accueil + fiches de cours</li><li>Barre de progression + menu burger</li><li>Fichiers HTML/CSS/JS séparés</li><li>Version mobile, tablette et desktop</li></ul>
+                </details>
+                <a class="lien-js" href="#js-8">Ajout JavaScript →</a>
+                <a class="lien-js" href="#php-8">Partie PHP →</a>
+                <button class="choisir" type="button" aria-pressed="false">Choisir ce sujet</button>
+            </article>
+        </div>
+
+        <section class="card" id="partie-js">
+            <h2>Partie JavaScript</h2>
+            <p>Cette liste décrit les fonctionnalités JavaScript à ajouter aux huit sujets, avec leurs contraintes techniques et leurs livrables. Chaque projet utilise <code>localStorage</code> pour au moins une fonctionnalité (préférence, progression, scores, likes…). Si vous avez choisi un sujet ci-dessus, sa fiche est mise en évidence.</p>
+            <p class="note-info">Conseil : <code>fetch</code> sur des fichiers locaux et les modules JavaScript (<code>type="module"</code>) exigent une page servie par un serveur local, par exemple l'extension Live Server de VS Code, et non ouverte directement.</p>
+        </section>
+
+        <div class="projets" id="liste-js">
+            <article class="card projet projet-js" id="js-1" data-n="1">
+                <h2><span class="num">1</span><span>Page d'accueil d'une startup fictive</span></h2>
+                <ul class="tags"><li>JavaScript modules</li><li>Accessibilité</li><li>Animations au scroll</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Menu dynamique (apparition/disparition au scroll)</li><li>Carrousel de témoignages avec transitions fluides</li><li>Validation avancée du formulaire de contact</li><li>Animations au scroll (reveal effects)</li><li>Compteurs animés (stats, clients, etc.)</li><li>Modal pour call-to-action, dont la fermeture est mémorisée avec localStorage (<a href="https://www.brevo.com/fr/blog/call-to-action-exemples-bonnes-pratiques/" target="_blank" rel="noopener noreferrer">exemples et bonnes pratiques</a>)</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5 sémantique, CSS3 moderne (animations)</li><li>JavaScript modules (architecture modulaire)</li><li>Accessibilité (aria-labels, focus management)</li><li>localStorage pour la persistance (par exemple la fermeture de la modal)</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Landing page complète et responsive</li><li>Code modulaire et professionnel</li><li>Optimisation SEO de base</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-1">← Sujet 1 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-2" data-n="2">
+                <h2><span class="num">2</span><span>Blog minimaliste interactif</span></h2>
+                <ul class="tags"><li>JavaScript modules</li><li>localStorage</li><li>SPA légère</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Recherche et filtrage d'articles en temps réel</li><li>Système de commentaires interactif (simulation)</li><li>Bouton « Retour en haut » avec animation</li><li>Mode clair/sombre persistant (localStorage)</li><li>Lecture progressive avec indicateur de scroll</li><li>Navigation fluide entre articles (SPA légère)</li><li>Partage d'articles sur réseaux sociaux (simulation)</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5 sémantique (article, section, time, etc.)</li><li>CSS3 moderne (variables CSS, transitions)</li><li>JavaScript modules (architecture modulaire)</li><li>LocalStorage pour la persistance des données</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Blog fonctionnel avec plusieurs articles</li><li>Code modulaire et maintenable</li><li>Design responsive avec mode sombre</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-2">← Sujet 2 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-3" data-n="3">
+                <h2><span class="num">3</span><span>Tableau de bord (dashboard)</span></h2>
+                <ul class="tags"><li>DOM</li><li>Chart.js</li><li>Modules</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Tri, filtrage et mise à jour dynamique des tableaux</li><li>Graphiques interactifs (Chart.js ou équivalent)</li><li>Actualisation automatique des données</li><li>Sauvegarde des préférences (tri, filtres) avec localStorage</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3, JavaScript (DOM + API graphique + modules)</li><li>localStorage pour la persistance des préférences</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Dashboard interactif HTML/CSS/JS</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-3">← Sujet 3 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-4" data-n="4">
+                <h2><span class="num">4</span><span>Page « Landing » pour une application mobile</span></h2>
+                <ul class="tags"><li>JavaScript vanilla</li><li>localStorage</li><li>Animations au scroll</li></ul>
+                <div><h3 class="sous">Objectif</h3><p class="objectif">Présenter une application mobile fictive et inciter au téléchargement, grâce à une page interactive qui retient les préférences du visiteur.</p></div>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Carrousel de captures d'écran de l'application (mockup)<ul class="precisions"><li>au moins 3 captures affichées dans le cadre d'un téléphone</li><li>boutons précédent/suivant, indicateurs (points) et navigation avec les flèches du clavier</li><li>boutons avec <code>aria-label</code> et focus visible</li></ul></li><li>Animations au scroll et bouton « Retour en haut »<ul class="precisions"><li>les sections de fonctionnalités apparaissent progressivement quand elles entrent dans l'écran (<code>IntersectionObserver</code> ou événement <code>scroll</code>)</li><li>le bouton « Retour en haut » n'apparaît qu'après un certain défilement et remonte en douceur</li><li>respect de <code>prefers-reduced-motion</code></li></ul></li><li>Formulaire « Être prévenu du lancement » avec validation côté client<ul class="precisions"><li>champs nom et e-mail vérifiés avant l'envoi (champ vide, format de l'e-mail)</li><li>messages d'erreur clairs, annoncés aux lecteurs d'écran (<code>aria-live</code>)</li><li>message de confirmation affiché sans rechargement de la page</li></ul></li><li>Mode clair/sombre persistant (localStorage)<ul class="precisions"><li>bouton de bascule accessible</li><li>au premier chargement, le thème suit <code>prefers-color-scheme</code></li><li>le choix est mémorisé avec <code>localStorage</code> et appliqué au rechargement</li></ul></li><li>Compteurs animés (téléchargements, note moyenne, avis)<ul class="precisions"><li>le comptage démarre quand la section devient visible</li></ul></li><li>Mémorisation du choix de plateforme (iOS / Android) avec localStorage<ul class="precisions"><li>les boutons de téléchargement s'adaptent à la plateforme choisie, même après rechargement</li></ul></li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5 sémantique (header, nav, main, section, footer)</li><li>CSS3 : parallax en CSS pur, animations et transitions</li><li>JavaScript vanilla (DOM, événements, localStorage), sans framework</li><li>Fichiers HTML/CSS/JS séparés, fonctions courtes et commentées</li><li>Design responsive (mobile, tablette, desktop) et accessible (alt, labels, focus visible)</li><li>Validation W3C du code</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Page unique avec présentation, mockup et boutons CTA</li><li>Fichiers HTML/CSS/JS séparés et bien organisés</li><li>Code commenté et maintenable</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-4">← Sujet 4 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-5" data-n="5">
+                <h2><span class="num">5</span><span>CV interactif en ligne</span></h2>
+                <ul class="tags"><li>JavaScript vanilla</li><li>localStorage</li><li>CSS print</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Barres de compétences animées au scroll</li><li>Téléchargement PDF généré dynamiquement</li><li>Mode clair/sombre avec persistance (localStorage)</li><li>Navigation fluide entre sections (ancres smooth)</li><li>Affichage conditionnel des détails (clic pour plus d'infos)</li><li>Timeline/parcours professionnel interactif</li><li>Filtrage des compétences par catégorie</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5 sémantique, CSS3 moderne (animations)</li><li>JavaScript vanilla (DOM, events, localStorage)</li><li>Version imprimable optimisée (CSS print)</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>CV dynamique une page + version PDF exportable</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-5">← Sujet 5 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-6" data-n="6">
+                <h2><span class="num">6</span><span>Mini magazine en ligne</span></h2>
+                <ul class="tags"><li>fetch</li><li>DOM</li><li>Événements</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Navigation dynamique entre pages (fetch local)</li><li>Carrousel d'images</li><li>Simulation de likes ou commentaires (sauvegardés avec localStorage)</li><li>Menu dynamique (apparition/disparition au scroll)</li><li>Témoignages automatiques avec effet de transition</li><li>Validation du formulaire côté client (avant envoi)</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5, CSS3, JavaScript (fetch, DOM, events)</li><li>localStorage pour la persistance des likes et commentaires</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Magazine interactif HTML/CSS/JS</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-6">← Sujet 6 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-7" data-n="7">
+                <h2><span class="num">7</span><span>Page de quiz interactif</span></h2>
+                <ul class="tags"><li>setInterval</li><li>localStorage</li><li>Classes</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Chronomètre par question avec compte à rebours</li><li>Calcul dynamique du score avec pénalités temporelles</li><li>Sauvegarde des meilleurs scores (localStorage)</li><li>Feedback immédiat après chaque réponse (bonne/mauvaise)</li><li>Système de rejouer avec reset complet</li><li>Gestion de différents types de questions (QCM, Vrai/Faux)</li><li>Barre de progression visuelle</li><li>Animation de transition entre les questions</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques et livrables</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5 sémantique, CSS3 moderne</li><li>JavaScript vanilla (setInterval, localStorage, classes)</li><li>Design responsive et accessible</li><li>Pas de rechargement de page pendant le quiz</li></ul>
+                    <h3 class="sous">Livrables</h3><ul class="liste"><li>Fichiers HTML/CSS/JS séparés et bien organisés</li><li>Code commenté et maintenable</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-7">← Sujet 7 en HTML/CSS</a>
+            </article>
+
+            <article class="card projet projet-js" id="js-8" data-n="8">
+                <h2><span class="num">8</span><span>Plateforme de cours en ligne (mini LMS)</span></h2>
+                <ul class="tags"><li>SPA légère</li><li>localStorage</li><li>Accessibilité</li></ul>
+                <div><h3 class="sous">Fonctionnalités JavaScript</h3><ul class="liste"><li>Navigation entre cours sans rechargement (SPA simplifiée)</li><li>Suivi de progression dynamique (pourcentage, checklist)</li><li>Sauvegarde automatique de la position dans les cours (localStorage)</li><li>Lecteur vidéo/cours avec marqueurs de progression</li><li>Système de quiz interactif avec validation immédiate</li><li>Interface d'administration simplifiée (ajout/suppression de cours)</li></ul></div>
+                <details class="plus">
+                    <summary>Contraintes techniques</summary>
+                    <h3 class="sous">Contraintes techniques</h3><ul class="liste"><li>HTML5 sémantique, CSS3 moderne, JavaScript</li><li>Architecture SPA légère (pas de framework lourd)</li><li>Stockage local pour la persistance des données</li><li>Design responsive et accessible</li></ul>
+                </details>
+                <a class="lien-js" href="#sujet-8">← Sujet 8 en HTML/CSS</a>
+            </article>
+        </div>
+
+        <section class="card" id="partie-php">
+            <h2>Partie PHP</h2>
+            <p>Chaque mini-projet est complété par une partie côté serveur. Les exigences suivantes s'appliquent à <b>tous</b> les sujets.</p>
+            <h3 class="sous">Exigences communes à tous les mini-projets</h3>
+            <ol class="liste">
+                <li>Le projet est développé en <b>code natif</b> : HTML, CSS, JavaScript et PHP, sans framework ni API REST.</li>
+                <li>Il assure <b>au moins une communication entre JavaScript et PHP</b>, par exemple :
+                    <ul class="precisions">
+                        <li>envoi d'un formulaire via JavaScript vers un script PHP ;</li>
+                        <li>rafraîchissement d'une partie de la page avec des données renvoyées par PHP ;</li>
+                        <li>lecture de données stockées en base via un appel JS → PHP.</li>
+                    </ul>
+                </li>
+            </ol>
+            <p class="note-info">Conseil : le PHP s'exécute sur un serveur local (XAMPP, WAMP ou MAMP, avec MySQL pour la base de données), pas en ouvrant le fichier directement. Un site hébergé sur GitHub Pages n'exécute pas le PHP : réservez-le à vos pages statiques.</p>
+        </section>
+
+        <div class="projets" id="liste-php">
+            <article class="card projet projet-php" id="php-1" data-n="1">
+                <h2><span class="num">1</span><span>Page d'accueil d'une startup fictive</span></h2>
+                <ul class="tags"><li>PHP</li><li>Base de données</li><li>Sécurité</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Traitement du formulaire de contact (vérification serveur, enregistrement, envoi d'email)</li><li>Sauvegarde des messages dans une base de données</li><li>Suivi des clics sur les boutons (compteurs enregistrés côté serveur)</li><li>Sécurisation du formulaire (anti-spam, vérification des champs)</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> envoi du formulaire de contact avec <code>fetch</code> vers un script PHP, qui répond par un message de confirmation ou d'erreur.</p>
+                <a class="lien-js" href="#sujet-1">← Sujet 1 en HTML/CSS</a>
+                <a class="lien-js" href="#js-1">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-2" data-n="2">
+                <h2><span class="num">2</span><span>Blog minimaliste interactif</span></h2>
+                <ul class="tags"><li>CRUD</li><li>Pagination</li><li>Flux RSS</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Gestion des articles et commentaires (ajout, modification, suppression)</li><li>Recherche et pagination des articles côté serveur</li><li>Génération d'un flux RSS statique</li><li>Validation et approbation manuelle des commentaires avant publication</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> ajout d'un commentaire sans rechargement : le script PHP l'enregistre et renvoie l'état (en attente d'approbation).</p>
+                <a class="lien-js" href="#sujet-2">← Sujet 2 en HTML/CSS</a>
+                <a class="lien-js" href="#js-2">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-3" data-n="3">
+                <h2><span class="num">3</span><span>Tableau de bord (dashboard)</span></h2>
+                <ul class="tags"><li>Sessions</li><li>Base de données</li><li>Export CSV</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Lecture et mise à jour des données dans la base</li><li>Authentification simple via sessions PHP</li><li>Export des données au format CSV</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> rafraîchissement périodique des données : un appel JavaScript lit les valeurs renvoyées par PHP et met à jour les tableaux et les graphiques.</p>
+                <a class="lien-js" href="#sujet-3">← Sujet 3 en HTML/CSS</a>
+                <a class="lien-js" href="#js-3">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-4" data-n="4">
+                <h2><span class="num">4</span><span>Page « Landing » pour une application mobile</span></h2>
+                <ul class="tags"><li>PHP</li><li>Base de données</li><li>Sessions</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Traitement du formulaire « Être prévenu du lancement » (vérification serveur, enregistrement en base, refus d'un e-mail déjà inscrit)</li><li>Suivi des clics sur les boutons de téléchargement iOS / Android (compteurs enregistrés côté serveur)</li><li>Page d'administration protégée par une session PHP, listant les inscrits et les compteurs</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> envoi du formulaire avec <code>fetch</code> vers un script PHP, qui répond sans rechargement de la page.</p>
+                <a class="lien-js" href="#sujet-4">← Sujet 4 en HTML/CSS</a>
+                <a class="lien-js" href="#js-4">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-5" data-n="5">
+                <h2><span class="num">5</span><span>CV interactif en ligne</span></h2>
+                <ul class="tags"><li>PDF</li><li>Base de données</li><li>Formulaire d'édition</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Génération du PDF côté serveur (ex. Dompdf / TCPDF)</li><li>Formulaire d'édition du contenu (ajout, mise à jour)</li><li>Sauvegarde des informations dans une base de données</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> affichage du CV à partir des données lues en base, et envoi du formulaire d'édition par JavaScript vers le script PHP.</p>
+                <a class="lien-js" href="#sujet-5">← Sujet 5 en HTML/CSS</a>
+                <a class="lien-js" href="#js-5">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-6" data-n="6">
+                <h2><span class="num">6</span><span>Mini magazine en ligne</span></h2>
+                <ul class="tags"><li>CRUD</li><li>Administration</li><li>Base de données</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Gestion complète des articles (ajout, modification, suppression)</li><li>Enregistrement des « likes » et commentaires dans la base</li><li>Interface d'administration pour publier du contenu</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> navigation entre articles sans rechargement complet (AJAX natif) : le contenu est renvoyé par PHP ; enregistrement d'un « like » par un appel JavaScript.</p>
+                <a class="lien-js" href="#sujet-6">← Sujet 6 en HTML/CSS</a>
+                <a class="lien-js" href="#js-6">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-7" data-n="7">
+                <h2><span class="num">7</span><span>Page de quiz interactif</span></h2>
+                <ul class="tags"><li>Scores</li><li>Validation serveur</li><li>Base de données</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Gestion des questions et réponses dans la base</li><li>Enregistrement et classement des scores des utilisateurs</li><li>Vérification et validation des réponses côté serveur</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> chargement des questions depuis PHP et envoi des réponses au serveur, qui renvoie la correction et le score.</p>
+                <a class="lien-js" href="#sujet-7">← Sujet 7 en HTML/CSS</a>
+                <a class="lien-js" href="#js-7">← Ajout JavaScript</a>
+            </article>
+
+            <article class="card projet projet-php" id="php-8" data-n="8">
+                <h2><span class="num">8</span><span>Mini plateforme de cours en ligne (LMS simplifié)</span></h2>
+                <ul class="tags"><li>Utilisateurs</li><li>Sessions</li><li>Administration</li></ul>
+                <div><h3 class="sous">Fonctionnalités PHP</h3><ul class="liste"><li>Gestion des utilisateurs (inscription, connexion, sessions)</li><li>Enregistrement de la progression en base de données</li><li>Ajout, modification et suppression des cours (espace admin)</li></ul></div>
+                <p class="echange"><b>Exemple de communication JS ↔ PHP :</b> navigation entre cours sans rechargement (AJAX natif) et enregistrement de la progression par un appel JavaScript vers PHP.</p>
+                <a class="lien-js" href="#sujet-8">← Sujet 8 en HTML/CSS</a>
+                <a class="lien-js" href="#js-8">← Ajout JavaScript</a>
+            </article>
+        </div>
+
+        <section class="card" id="rapport">
+            <h2>Modèle de rapport de mini projet</h2>
+            <p>Le rapport suit un plan en huit parties. La page de garde indique le titre du mini projet, les deux étudiants (« Étudiant 1 » et « Étudiant 2 ») et l'année universitaire A.U. 2025/2026.</p>
+            <ol class="plan"><li><span class="num">1</span><div><strong>Introduction</strong><small>Contexte et sujet du projet.</small></div></li><li><span class="num">2</span><div><strong>Cahier des charges / Objectifs</strong><small>Un paragraphe qui décrit les objectifs.</small></div></li><li><span class="num">3</span><div><strong>Conception</strong><small>Structure du dossier, structure HTML, charte graphique, outils utilisés.</small></div></li><li><span class="num">4</span><div><strong>Implémentation</strong><small>Code et explications, avec des exemples HTML et CSS.</small></div></li><li><span class="num">5</span><div><strong>Résultat final</strong><small>Captures d'écran, commentaire du rendu, lien de démonstration (optionnel).</small></div></li><li><span class="num">6</span><div><strong>Difficultés rencontrées et solutions</strong><small>Les problèmes rencontrés et la manière de les résoudre.</small></div></li><li><span class="num">7</span><div><strong>Conclusion</strong><small>Ce que le projet vous a appris et la suite possible.</small></div></li><li><span class="num">8</span><div><strong>Annexes (facultatif)</strong><small>Code complet, liens de ressources ou documentation utilisée.</small></div></li></ol>
+            <h3 class="sous">Exemples du modèle (partie Conception et Implémentation)</h3>
+            <div class="rapport-code">
+                <figure class="file"><figcaption>Structure du dossier</figcaption>
+<pre><code>/projet-html-css
+├── index.html
+├── style.css
+├── /images
+└── /pages</code></pre></figure>
+                <figure class="file"><figcaption>Exemple de code HTML</figcaption>
+<pre><code>&lt;header&gt;
+  &lt;h1&gt;Agence Web Nova&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Accueil&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Services&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</code></pre></figure>
+                <figure class="file"><figcaption>Exemple de code CSS</figcaption>
+<pre><code>header {
+  background-color: #0077b6;
+  color: white;
+  padding: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+}</code></pre></figure>
+            </div>
+            <p class="retenir">Dans « Difficultés rencontrées », décrivez des cas concrets, par exemple un problème d'alignement résolu avec <code>display: flex</code> ou un mauvais rendu sur mobile corrigé avec des media queries.</p>
+            <div class="liens-pdf">
+                <a href="liste_de_sujets.pdf" target="_blank" rel="noopener">Liste des sujets (PDF)</a>
+                <a href="mod%C3%A8le_de_compte-rendu.pdf" target="_blank" rel="noopener">Modèle de compte-rendu (PDF)</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <address class="footer-id">
+                <strong>Mr. Sofiene Ben Ahmed</strong>
+                <span>Professeur Tronc Commun</span>
+                <span>Département Informatique</span>
+                <span>Institut Supérieur des Sciences Appliquées et de Technologie de Sousse (ISSAT Sousse)</span>
+            </address>
+            <ul class="footer-contact">
+                <li><span>E-mail</span><a href="mailto:sofiene.benahmed.issatso@gmail.com">sofiene.benahmed.issatso@gmail.com</a></li>
+                <li><span>Tél</span><a href="tel:+21673382656">+216 73 382 656</a></li>
+            </ul>
+        </div>
+        <p class="footer-copy">ISSAT Sousse · Développement Web · Mini-projets FIA3</p>
+    </footer>
+    <script src="js/web.js"></script>
+    <script src="js/projets.js"></script>
+</body>
+</html>

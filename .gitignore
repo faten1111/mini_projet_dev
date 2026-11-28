@@ -1,0 +1,16 @@
+# Configuration locale sensible (identifiants personnels)
+php/config/database.local.php
+.env
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
